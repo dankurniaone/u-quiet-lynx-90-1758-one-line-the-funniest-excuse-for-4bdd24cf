@@ -6,7 +6,7 @@
 
 [Bounty page](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf)
 
-A small Python program. It writes one excuse for being late to work to `entry.txt`, in `/output` by default or in `$MAKEFUN_OUTPUT_DIR` when that variable is set.
+A small Python program. It writes one excuse for being late to work to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` when that variable is set, and also to `/output` and `./output` where those are writable.
 
 Run it with:
 
